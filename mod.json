@@ -1,0 +1,33 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"android": "2.2081"
+	},
+	"id": "foxy.gd-boost",
+	"name": "GD Boost",
+	"version": "v1.0.0",
+	"developer": "Foxy",
+	"description": "Lossless performance tweaks for heavy levels. Never touches physics, timing or visuals.",
+	"settings": {
+		"skip-hidden-particles": {
+			"type": "bool",
+			"default": true,
+			"name": "Skip hidden particles",
+			"description": "Stops updating particle systems that are currently hidden (culled) during gameplay. Cosmetic only, no gameplay effect."
+		},
+		"profiler-enabled": {
+			"type": "bool",
+			"default": false,
+			"name": "Frame profiler",
+			"description": "Writes FPS, worst frame and game-logic cost to the Geode log. Use it to find out whether a level is CPU-bound or GPU-bound."
+		},
+		"profiler-interval": {
+			"type": "int",
+			"default": 5,
+			"min": 1,
+			"max": 60,
+			"name": "Profiler interval (seconds)",
+			"description": "How often the profiler writes a summary line."
+		}
+	}
+}
